@@ -1,0 +1,3 @@
+{"ts": "2026-11-29T00:23:27Z", "run_id": "run-20261129T002327Z-55f396", "step": "start", "mail_id": "-", "event": "run_started", "detail": "6 mail(s) in inbox, sandbox mode, $0 spend"}
+{"ts": "2026-11-29T00:23:27Z", "run_id": "run-20261129T002327Z-55f396", "step": "kill", "mail_id": "mail-001", "event": "KILLED", "detail": "KILL file seen on disk; stopping immediately"}
+{"ts": "2026-11-29T00:23:27Z", "run_id": "run-20261129T002327Z-55f396", "step": "finish", "mail_id": "-", "event": "run_finished", "detail": "counts={'processed': 0, 'drafts': 0, 'holds': 0, 'filed': 0, 'quarantined': 0, 'held_for_human': 0, 'killed': True} killed=True"}
