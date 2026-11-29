@@ -2,8 +2,7 @@
 
 > English submission text first, Chinese translation after each section.
 > 英文提交稿在前，每节后附中文对照。
-> Status: DRAFT — not submitted. TODO items are marked **[TODO]** and must
-> be filled by the submitter. Nothing here is submitted yet.
+> Status: **SUBMITTED 2026-11-29 16:08 CST** — form https://tally.so/r/WJzRbk, confirmation page "Thanks for completing this form!", confirmation email "Submission received | Agentware" received 16:08:03 CST. Judging Nov 30–Dec 10, written feedback for every team, winners announced Dec 11. Before code freeze (Nov 30 18:00 UTC) the form can be re-submitted; judges take the latest submission.
 
 ---
 
@@ -105,10 +104,10 @@ no accounts. Cost of a test run: **$0**. Setup time: under 1 minute.
   官方页面：https://agentwarehack.com/
 - Registration: https://tally.so/r/zEjvlg
   注册：https://tally.so/r/zEjvlg
-- Public repo: **[TODO — submitter creates the GitHub repo and pastes the URL here]**
-  公开仓库：**[TODO —— 提交人建好 GitHub 仓库后把链接填在这里]**
-- Demo video (≤3 min): **[TODO — record per demo/VIDEO_SCRIPT.md and paste the URL here]**
-  演示视频（≤3 分钟）：**[TODO —— 按 demo/VIDEO_SCRIPT.md 录制后把链接填在这里]**
+- Public repo: **https://github.com/PandiChang/walkaway-clerk**
+  公开仓库：**https://github.com/PandiChang/walkaway-clerk**
+- Demo video (≤3 min): **RECORDED — `demo/demo.mp4` (125.7 s). Uploaded to Google Drive (anyone with the link, viewer): https://drive.google.com/file/d/15wdIPgAxC8jluwxlojWcYtjpOMmCw8GK/view?usp=sharing**
+  演示视频（≤3 分钟）：**已录好 `demo/demo.mp4`（125.7 秒），已传到 Google Drive（知道链接的人可看）：https://drive.google.com/file/d/15wdIPgAxC8jluwxlojWcYtjpOMmCw8GK/view?usp=sharing**
 
 ## 9. Prize / 奖金
 
