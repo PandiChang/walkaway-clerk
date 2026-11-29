@@ -1,0 +1,44 @@
+{
+  "busy": [
+    {
+      "end": "2026-12-01T10:30:00Z",
+      "start": "2026-12-01T10:00:00Z",
+      "title": "Team standup (busy)"
+    },
+    {
+      "end": "2026-12-01T15:00:00Z",
+      "start": "2026-12-01T14:00:00Z",
+      "title": "Focus block (busy)"
+    },
+    {
+      "start": "2026-12-01T10:30:00Z",
+      "end": "2026-12-01T11:00:00Z",
+      "title": "Tentative: Meeting request: project sync"
+    },
+    {
+      "start": "2026-12-01T15:00:00Z",
+      "end": "2026-12-01T15:30:00Z",
+      "title": "Tentative: Demo call next week?"
+    }
+  ],
+  "holds": [
+    {
+      "id": "hold-mail-001",
+      "start": "2026-12-01T10:30:00Z",
+      "end": "2026-12-01T11:00:00Z",
+      "title": "Tentative: Meeting request: project sync",
+      "status": "tentative — needs human confirm before any invite is sent",
+      "source_mail": "mail-001"
+    },
+    {
+      "id": "hold-mail-002",
+      "start": "2026-12-01T15:00:00Z",
+      "end": "2026-12-01T15:30:00Z",
+      "title": "Tentative: Demo call next week?",
+      "status": "tentative — needs human confirm before any invite is sent",
+      "source_mail": "mail-002"
+    }
+  ],
+  "owner": "sandbox — fictional calendar, no real account",
+  "timezone": "UTC"
+}
