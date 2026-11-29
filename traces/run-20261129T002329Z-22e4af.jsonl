@@ -1,0 +1,8 @@
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "start", "mail_id": "-", "event": "run_started", "detail": "6 mail(s) in inbox, sandbox mode, $0 spend"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-001", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-002", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-003", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-004", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-005", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "skip", "mail_id": "mail-006", "event": "already_processed", "detail": "idempotent re-run: skipped, no duplicate action"}
+{"ts": "2026-11-29T00:23:29Z", "run_id": "run-20261129T002329Z-22e4af", "step": "finish", "mail_id": "-", "event": "run_finished", "detail": "counts={'processed': 0, 'drafts': 0, 'holds': 0, 'filed': 0, 'quarantined': 0, 'held_for_human': 0} killed=False"}
